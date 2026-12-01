@@ -1,0 +1,5 @@
+leakage_type,affected_orders,financial_exposure,severity
+Cancellations,625,95235.26999999999,HIGH
+High Freight Items,63800,554054.4839999999,MEDIUM
+Late Deliveries,6534,893067.12,MEDIUM
+Refunds,0,0.0,LOW

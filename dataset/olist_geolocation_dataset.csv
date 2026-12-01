@@ -1,0 +1,101 @@
+geolocation_lat,geolocation_lng,state,state_name,market,municipality
+-26.42406,-58.16531,SP,SP State,Southeast,Sao Paulo
+-28.16764,-53.22042,SP,SP State,Southeast,Rio de Janeiro
+-26.71314,-72.42294,SP,SP State,Southeast,Belo Horizonte
+-38.48877,-50.46154,SP,SP State,Southeast,Salvador
+-43.84907,-60.54979,SP,SP State,Southeast,Curitiba
+-33.50509,-71.06587,SP,SP State,Southeast,Porto Alegre
+-41.40734,-68.78337,SP,SP State,Southeast,Florianópolis
+-34.19179,-50.94799,SP,SP State,Southeast,Goiania
+-30.7459,-62.23244,SP,SP State,Southeast,Recife
+-25.69315,-52.52617,SP,SP State,Southeast,Manaus
+-28.4327,-59.20298,RJ,RJ State,Southeast,Sao Paulo
+-39.98669,-65.57091,RJ,RJ State,Southeast,Rio de Janeiro
+-42.53495,-46.19336,RJ,RJ State,Southeast,Belo Horizonte
+-38.39792,-54.74143,RJ,RJ State,Southeast,Salvador
+-37.58207,-53.02753,RJ,RJ State,Southeast,Curitiba
+-42.76648,-51.72359,RJ,RJ State,Southeast,Porto Alegre
+-33.08407,-53.47874,RJ,RJ State,Southeast,Florianópolis
+-27.60838,-70.8329,RJ,RJ State,Southeast,Goiania
+-27.72804,-49.46611,RJ,RJ State,Southeast,Recife
+-36.97501,-70.84265,RJ,RJ State,Southeast,Manaus
+-34.56473,-60.9345,MG,MG State,Southeast,Sao Paulo
+-31.39339,-63.76929,MG,MG State,Southeast,Rio de Janeiro
+-44.31772,-49.58071,MG,MG State,Southeast,Belo Horizonte
+-37.3819,-70.94386,MG,MG State,Southeast,Salvador
+-36.95764,-46.35396,MG,MG State,Southeast,Curitiba
+-33.49191,-58.31687,MG,MG State,Southeast,Porto Alegre
+-36.2375,-68.42651,MG,MG State,Southeast,Florianópolis
+-37.29693,-56.40717,MG,MG State,Southeast,Goiania
+-43.60783,-64.97089,MG,MG State,Southeast,Recife
+-33.76665,-57.78706,MG,MG State,Southeast,Manaus
+-37.66259,-61.12991,BA,BA State,Other,Sao Paulo
+-42.71338,-64.27135,BA,BA State,Other,Rio de Janeiro
+-31.8025,-56.34681,BA,BA State,Other,Belo Horizonte
+-38.67944,-54.60057,BA,BA State,Other,Salvador
+-39.14999,-65.3525,BA,BA State,Other,Curitiba
+-25.56097,-59.70509,BA,BA State,Other,Porto Alegre
+-38.47966,-68.16341,BA,BA State,Other,Florianópolis
+-33.4667,-64.72408,BA,BA State,Other,Goiania
+-32.85414,-46.84329,BA,BA State,Other,Recife
+-27.93456,-50.07315,BA,BA State,Other,Manaus
+-41.21402,-51.55013,PR,PR State,Other,Sao Paulo
+-44.34902,-73.11216,PR,PR State,Other,Rio de Janeiro
+-32.71654,-60.82094,PR,PR State,Other,Belo Horizonte
+-36.75992,-53.36607,PR,PR State,Other,Salvador
+-44.1734,-60.73284,PR,PR State,Other,Curitiba
+-35.45599,-63.79846,PR,PR State,Other,Porto Alegre
+-35.80157,-52.18656,PR,PR State,Other,Florianópolis
+-33.32151,-71.485,PR,PR State,Other,Goiania
+-33.57811,-71.65612,PR,PR State,Other,Recife
+-37.9508,-70.15024,PR,PR State,Other,Manaus
+-38.07097,-48.24847,RS,RS State,Other,Sao Paulo
+-31.50433,-52.66463,RS,RS State,Other,Rio de Janeiro
+-25.53397,-60.27466,RS,RS State,Other,Belo Horizonte
+-39.78756,-69.0797,RS,RS State,Other,Salvador
+-32.54303,-55.67247,RS,RS State,Other,Curitiba
+-31.30031,-48.25952,RS,RS State,Other,Porto Alegre
+-38.22638,-46.8359,RS,RS State,Other,Florianópolis
+-30.62987,-57.09143,RS,RS State,Other,Goiania
+-32.83963,-71.52227,RS,RS State,Other,Recife
+-37.46103,-57.33402,RS,RS State,Other,Manaus
+-37.92853,-47.03106,SC,SC State,Other,Sao Paulo
+-37.394,-52.24831,SC,SC State,Other,Rio de Janeiro
+-29.89978,-57.69143,SC,SC State,Other,Belo Horizonte
+-25.51284,-54.3396,SC,SC State,Other,Salvador
+-35.71719,-64.99912,SC,SC State,Other,Curitiba
+-32.71409,-49.98513,SC,SC State,Other,Porto Alegre
+-36.04686,-66.27645,SC,SC State,Other,Florianópolis
+-25.41408,-66.45997,SC,SC State,Other,Goiania
+-28.46889,-55.37857,SC,SC State,Other,Recife
+-30.17402,-69.98246,SC,SC State,Other,Manaus
+-31.69437,-50.27571,GO,GO State,Other,Sao Paulo
+-30.49297,-61.84743,GO,GO State,Other,Rio de Janeiro
+-32.10948,-71.41124,GO,GO State,Other,Belo Horizonte
+-32.99797,-51.76515,GO,GO State,Other,Salvador
+-38.04828,-57.6097,GO,GO State,Other,Curitiba
+-36.32627,-53.20079,GO,GO State,Other,Porto Alegre
+-30.74156,-62.70128,GO,GO State,Other,Florianópolis
+-23.65529,-61.57728,GO,GO State,Other,Goiania
+-30.97913,-68.06051,GO,GO State,Other,Recife
+-29.64893,-56.14423,GO,GO State,Other,Manaus
+-40.24195,-64.28171,PE,PE State,Other,Sao Paulo
+-27.76531,-59.15804,PE,PE State,Other,Rio de Janeiro
+-34.54128,-52.08161,PE,PE State,Other,Belo Horizonte
+-24.65187,-66.67326,PE,PE State,Other,Salvador
+-25.45736,-64.54122,PE,PE State,Other,Curitiba
+-39.33048,-72.45742,PE,PE State,Other,Porto Alegre
+-43.71031,-56.64474,PE,PE State,Other,Florianópolis
+-31.58493,-65.1211,PE,PE State,Other,Goiania
+-44.41893,-55.82587,PE,PE State,Other,Recife
+-31.89621,-68.25243,PE,PE State,Other,Manaus
+-27.90509,-65.72535,PA,PA State,Other,Sao Paulo
+-27.49658,-72.51806,PA,PA State,Other,Rio de Janeiro
+-27.89686,-71.70748,PA,PA State,Other,Belo Horizonte
+-33.21838,-61.79985,PA,PA State,Other,Salvador
+-36.36537,-47.82873,PA,PA State,Other,Curitiba
+-37.85193,-46.14248,PA,PA State,Other,Porto Alegre
+-25.56482,-49.46759,PA,PA State,Other,Florianópolis
+-36.46898,-54.46618,PA,PA State,Other,Goiania
+-34.66704,-57.09725,PA,PA State,Other,Recife
+-44.35901,-46.64135,PA,PA State,Other,Manaus

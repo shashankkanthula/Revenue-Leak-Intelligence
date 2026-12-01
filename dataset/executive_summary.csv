@@ -1,0 +1,10 @@
+metric,value
+total_orders,99441.0
+delivered_orders,96478.0
+canceled_orders,625.0
+total_gmv,13591643.700000003
+total_freight,2251909.54
+cancellation_rate,0.6285133898492574
+on_time_delivery_rate,93.22747154791766
+avg_rating,4.08642062404257
+lost_revenue,95235.26999999999
